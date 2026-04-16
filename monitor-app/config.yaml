@@ -1,0 +1,48 @@
+interval: 30   
+
+services:
+  - name: nodered-1880
+    port: 1880
+    cpu: 50
+    memory: 50
+
+  - name: nodered-1881
+    port: 1881
+    cpu: 50
+    memory: 50
+
+  - name: nodered-1882
+    port: 1882
+    cpu: 50
+    memory: 50
+
+  - name: nodered-1885
+    port: 1885
+    cpu: 50
+    memory: 50
+
+  - name: NodeRed1883
+    port: 1883
+    cpu: 50
+    memory: 50
+
+  - name: NodeRed1884
+    port: 1884
+    cpu: 50
+    memory: 50
+
+  - name: NodeRed1887
+    port: 1884
+    cpu: 50
+    memory: 50
+
+
+  - name: mongod
+    cpu: 50
+    memory: 50
+
+resource_thresholds:   # ✅ fixed key name
+  cpu: 50
+  ram: 50
+  disk: 50
+  battery: 20
