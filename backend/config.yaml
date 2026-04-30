@@ -1,0 +1,89 @@
+port: 8000
+interval: 1  
+
+services:
+
+  - name: nodered-1880
+    type: pm2
+    port: 1880
+    process: node
+    cpu: 50
+    memory: 50
+
+  - name: nodered-1881
+    type: pm2
+    port: 1881
+    process: node
+    cpu: 50
+    memory: 50
+
+  - name: nodered-1882
+    type: pm2
+    port: 1882
+    process: node
+    cpu: 50
+    memory: 50
+
+  - name: nodered-1885
+    type: pm2
+    port: 1885
+    process: node
+    cpu: 50
+    memory: 50
+
+  - name: NodeRed1883
+    type: nssm
+    port: 1883
+    process: node
+    cpu: 50
+    memory: 50
+
+  - name: NodeRed1884
+    type: nssm
+    port: 1884
+    process: node
+    cpu: 50
+    memory: 50
+
+  - name: NodeRed-1887
+    type: nssm
+    port: 1887
+    process: node
+    cpu: 50
+    memory: 50
+
+  - name: MongoDB
+    type: system
+    process: mongod
+    cpu: 50
+    memory: 50
+
+  - name: postgresql-x64-17
+    type: system
+    port: 5432
+    process: postgres
+    cpu: 50
+    memory: 50
+
+  - name: notepad
+    type: system
+    process: notepad.exe
+    cpu: 50
+    memory: 50
+  - name: chrome
+    type: system
+    process: chrome.exe
+    cpu: 50
+    memory: 50
+ 
+
+resource_thresholds:   
+  cpu: 50
+  ram: 50
+  disk: 50
+  battery: 20
+
+email:
+  sender: "padmapoojashetty98@gmail.com"
+  password: 
+  receiver: "padmapoojashetty86@gmail.com"
